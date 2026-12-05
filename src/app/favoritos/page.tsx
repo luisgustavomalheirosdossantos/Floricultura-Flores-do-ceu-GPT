@@ -1,0 +1,1 @@
+import {FavoritesView} from "@/components/favorites-view";export default function Favorites(){return <main className="container-site shop-page"><div className="shop-intro"><span className="eyebrow">SUA SELEÇÃO</span><h1 className="serif">Favoritos</h1><p>Flores e presentes que conquistaram seu coração.</p></div><FavoritesView/></main>}

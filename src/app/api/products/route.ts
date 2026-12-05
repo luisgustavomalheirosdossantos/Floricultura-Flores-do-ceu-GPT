@@ -1,0 +1,2 @@
+import {NextResponse} from "next/server";import {prisma} from "@/lib/prisma";
+export async function GET(req:Request){const ids=new URL(req.url).searchParams.get("ids")?.split(",").filter(Boolean).slice(0,50)||[];if(!ids.length)return NextResponse.json([]);const products=await prisma.product.findMany({where:{id:{in:ids},active:true},include:{category:{select:{name:true}}}});return NextResponse.json(products.map(p=>({...p,price:p.price.toString(),compareAtPrice:p.compareAtPrice?.toString()??null})),{headers:{"Cache-Control":"no-store"}})}

@@ -1,0 +1,1 @@
+import { AuthForm } from "@/components/auth-form"; export default function Login(){return <main className="container-site py-16 max-w-lg"><h1 className="serif text-4xl mb-2">Bem-vindo de volta</h1><p className="text-[#758078] mb-8">Entre para acompanhar seus pedidos.</p><AuthForm mode="login"/></main>}

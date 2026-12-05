@@ -1,0 +1,1 @@
+import { CheckoutForm } from "@/components/checkout-form"; export default function Checkout(){return <main className="container-site py-12 max-w-3xl"><p className="text-xs uppercase tracking-[.2em] text-[#9a7771]">Quase lá</p><h1 className="serif text-5xl mt-2 mb-8">Finalizar pedido</h1><CheckoutForm/></main>}

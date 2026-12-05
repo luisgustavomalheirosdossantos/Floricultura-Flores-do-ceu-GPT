@@ -1,0 +1,1 @@
+import { CartView } from "@/components/cart-view"; export default function Carrinho(){return <main className="container-site py-12"><p className="text-xs uppercase tracking-[.2em] text-[#9a7771]">Sua seleção</p><h1 className="serif text-5xl mt-2 mb-8">Carrinho</h1><CartView/></main>}

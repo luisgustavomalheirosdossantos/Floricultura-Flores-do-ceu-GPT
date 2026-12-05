@@ -1,0 +1,1 @@
+import { AuthForm } from "@/components/auth-form"; export default function Cadastro(){return <main className="container-site py-16 max-w-lg"><h1 className="serif text-4xl mb-2">Crie sua conta</h1><p className="text-[#758078] mb-8">Seus dados ficam protegidos.</p><AuthForm mode="register"/></main>}
