@@ -1,11 +1,50 @@
-generator client { provider = "prisma-client-js" }
-datasource db { provider = "postgresql" url = env("DATABASE_URL") directUrl = env("DIRECT_URL") }
 
-enum Role { CUSTOMER ADMIN }
-enum OrderStatus { PENDING CONFIRMED PREPARING READY_FOR_DELIVERY OUT_FOR_DELIVERY DELIVERED CANCELLED }
-enum PaymentMethod { PIX CREDIT_CARD DEBIT_CARD CASH }
-enum PaymentStatus { PENDING PAID FAILED REFUNDED }
-enum DeliveryStatus { NOT_SCHEDULED SCHEDULED IN_TRANSIT DELIVERED FAILED }
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Role {
+  CUSTOMER
+  ADMIN
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  PREPARING
+  READY_FOR_DELIVERY
+  OUT_FOR_DELIVERY
+  DELIVERED
+  CANCELLED
+}
+
+enum PaymentMethod {
+  PIX
+  CREDIT_CARD
+  DEBIT_CARD
+  CASH
+}
+
+enum PaymentStatus {
+  PENDING
+  PAID
+  FAILED
+  REFUNDED
+}
+
+enum DeliveryStatus {
+  NOT_SCHEDULED
+  SCHEDULED
+  IN_TRANSIT
+  DELIVERED
+  FAILED
+}
 
 model User {
  id String @id @default(cuid())
